@@ -1,0 +1,26 @@
+[package]
+name = "cvg"
+version = "0.1.0"
+edition = "2024"
+description = "CLI and TUI controller for Clash Verge runtime"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/HibariX/clash-verge-cli"
+keywords = ["clash", "mihomo", "clash-verge", "cli", "tui"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+anyhow = "1.0"
+chrono = { version = "0.4", features = ["clock"] }
+clap = { version = "4.5", features = ["derive"] }
+crossterm = "0.28"
+dirs = "6.0"
+ratatui = "0.28"
+reqwest = { version = "0.12", features = ["json"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+serde_yaml = "0.9"
+tokio = { version = "1.47", features = ["macros", "rt-multi-thread", "time"] }
+unicode-width = "0.1"
+url = "2.5"
+urlencoding = "2.1"
